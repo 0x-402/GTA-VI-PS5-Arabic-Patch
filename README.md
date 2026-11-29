@@ -1,77 +1,67 @@
+<div align="center" dir="rtl">
 
-<div align="center">
+<img src="images/banner.png" alt="مشروع تعريب GTA VI لأجهزة PS5 المعدلة" width="100%">
 
-# GTA VI – PS5 Arabic Patch
+<br><br>
 
-**مشروع تعريب Grand Theft Auto VI لأجهزة PS5 المعدلة**
+<a href="../../releases/latest"><img src="images/download.png" alt="تنزيل آخر إصدار" width="300"></a>
 
-![Platform](https://img.shields.io/badge/Platform-PS5-003791?style=for-the-badge&logo=playstation&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.0.0-success?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-Arabic-green?style=for-the-badge)
+<br><br>
 
-[تحميل التعريب](../../releases/latest) • [الإبلاغ عن مشكلة](../../issues) • [PSPKG](https://pspkg.com)
+**[صفحة كل الإصدارات](../../releases)** · **[الإبلاغ عن مشكلة](../../issues)** · **[موقع PSPKG](https://pspkg.com)**
 
 </div>
 
----
+<br>
+
+<div dir="rtl">
 
 ## نبذة عن المشروع
 
-مشروع تعريب مستقل للعبة GTA VI، بالتعاون بين المطورين 402 وh5d7r، بهدف تقديم تجربة عربية عالية الجودة لأجهزة PS5 المعدلة.
+مشروع تعريب مستقل للعبة **Grand Theft Auto VI**، بالتعاون بين المطورين **[402](https://github.com/0x-402)** و **[h5d7r](https://github.com/h5d7r)**، يهدف إلى تقديم تجربة عربية متكاملة وعالية الجودة مخصصة لأجهزة **PS5 المعدّلة**، مع عناية خاصة بدقة الترجمة وملاءمتها لأجواء اللعبة وسياق أحداثها.
 
 ## مميزات التعريب
 
-- ترجمة عربية مراجعة ومدققة لغويًا.
-- مراعاة سياق الحوارات وأحداث القصة.
-- تحسين صياغة النصوص والمصطلحات.
-- لا يتطلب إعادة تحميل اللعبة بالكامل.
-- تحديثات دورية لتحسين الجودة ومعالجة الأخطاء.
+<p align="center">
+  <img src="images/features.png" alt="مميزات تعريب GTA VI: ترجمة مراجعة ومدققة، مراعاة سياق القصة، صياغة متقنة للمصطلحات، بدون إعادة تحميل اللعبة، تحديثات دورية، ومهيأ لأجهزة PS5 المعدلة" width="100%">
+</p>
 
-## التحميل
+<p align="center"><img src="images/divider.png" alt="" width="100%"></p>
 
-يمكن تحميل أحدث إصدار من التعريب عبر صفحة الإصدارات.
+## التحميل والتثبيت
 
-[![Download](https://img.shields.io/badge/Download-Arabic_Patch-2ea44f?style=for-the-badge&logo=github)](../../releases/latest)
+1. اضغط على زر **تنزيل آخر إصدار** في أعلى الصفحة للانتقال مباشرة إلى أحدث نسخة من التعريب في [صفحة الإصدارات](../../releases/latest).
+2. حمّل حزمة التعريب المتوافقة مع إصدار اللعبة لديك دون الحاجة إلى إعادة تحميل اللعبة بالكامل.
+3. طبّق خطوات التثبيت الموضحة في صفحة الإصدار على جهاز **PS5 المعدّل**، ثم شغّل اللعبة واستمتع بالتجربة العربية.
 
 ## الإبلاغ عن الأخطاء
 
-للإبلاغ عن الأخطاء اللغوية أو التقنية، يرجى فتح بلاغ عبر قسم [Issues](../../issues).
+نسعد بمساهمتكم في تحسين جودة التعريب؛ في حال مصادفة أي ملاحظة لغوية أو مشكلة تقنية أثناء اللعب، يرجى فتح بلاغ جديد وتوضيح مكان الملاحظة:
 
----
+<p align="center">
+  <a href="../../issues"><img src="images/report.png" alt="الإبلاغ عن خطأ أو مشكلة عبر قسم Issues" width="290"></a>
+</p>
 
-## المطورون | Developers
+<p align="center"><img src="images/divider.png" alt="" width="100%"></p>
+
+## فريق التطوير
+
+<p align="center">
+  <a href="https://github.com/0x-402"><img src="images/dev-402.png" alt="402 - مطور التعريب" width="360"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/h5d7r"><img src="images/dev-h5d7r.png" alt="h5d7r - مطور التعريب" width="360"></a>
+</p>
+
+<p align="center">
+  <a href="https://pspkg.com"><img src="images/pspkg.png" alt="زيارة موقع PSPKG.COM" width="290"></a>
+</p>
+
+<p align="center"><img src="images/divider.png" alt="" width="100%"></p>
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="150">
-<a href="https://github.com/0x-402">
-<img src="https://github.com/0x-402.png" width="90" alt="402"/>
-<br />
-<b>402</b>
-</a>
-</td>
-<td align="center" width="150">
-<a href="https://github.com/h5d7r">
-<img src="https://github.com/h5d7r.png" width="90" alt="h5d7r"/>
-<br />
-<b>h5d7r</b>
-</a>
-</td>
-</tr>
-</table>
-
-[![Website](https://img.shields.io/badge/Website-PSPKG.COM-16a34a?style=for-the-badge)](https://pspkg.com)
+<sub>هذا المشروع اجتهاد مستقل وغير رسمي، ولا يتبع شركة <b>Rockstar Games</b> أو <b>Take-Two Interactive</b>.<br>جميع حقوق اللعبة والعلامات التجارية محفوظة لأصحابها.</sub>
 
 </div>
-
----
-
-<div align="center">
-
-هذا المشروع غير رسمي ولا يتبع Rockstar Games.
-
-جميع حقوق اللعبة محفوظة لأصحابها.
 
 </div>
