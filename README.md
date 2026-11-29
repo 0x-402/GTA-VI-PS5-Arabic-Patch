@@ -8,7 +8,9 @@
 
 <br><br>
 
-**[قناة تلكرام — أخبار التعريب وتحديثاته والمناقشات](https://t.me/+htluNECxFAdkMTk8)**
+<a href="https://t.me/+htluNECxFAdkMTk8"><img src="https://img.shields.io/badge/TELEGRAM-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="قناة تلكرام" height="54"></a>
+
+**قناة أخبار التعريب وتحديثاته والمناقشات**
 
 <br>
 
